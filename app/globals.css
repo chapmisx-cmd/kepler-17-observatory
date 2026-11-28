@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0D1117;
+  --foreground: #F0F4F8;
+  --card: #151B23;
+  --card-foreground: #F0F4F8;
+  --popover: #151B23;
+  --popover-foreground: #F0F4F8;
+  --primary: #C29D38;
+  --primary-foreground: #0A0D12;
+  --secondary: #1F2633;
+  --secondary-foreground: #E2E8F0;
+  --muted: #1A202C;
+  --muted-foreground: #94A3B8;
+  --accent: #2A364F;
+  --accent-foreground: #F0F4F8;
+  --border: #232D3F;
+  --input: #1F2633;
+  --ring: #C29D38;
+}
+
+/* Light / Day mode: Warm technical paper with graphite */
+.day-mode {
+  --background: #F4F3EF;
+  --foreground: #14171F;
+  --card: #FFFFFF;
+  --card-foreground: #14171F;
+  --primary: #18324B;
+  --primary-foreground: #FFFFFF;
+  --secondary: #E6E4DD;
+  --secondary-foreground: #18324B;
+  --muted: #E2DFD6;
+  --muted-foreground: #5A6275;
+  --accent: #C29D38;
+  --accent-foreground: #14171F;
+  --border: #D3CFBE;
+  --input: #FFFFFF;
+  --ring: #C29D38;
+}
+
+/* Deep Night Adaptation mode (Красный фонарь / астрономическая адаптация к темноте) */
+.night-vision {
+  --background: #0B0303 !important;
+  --foreground: #EF4444 !important;
+  --card: #170707 !important;
+  --card-foreground: #FCA5A5 !important;
+  --primary: #DC2626 !important;
+  --primary-foreground: #000000 !important;
+  --secondary: #2B0A0A !important;
+  --secondary-foreground: #F87171 !important;
+  --muted: #240808 !important;
+  --muted-foreground: #B91C1C !important;
+  --accent: #7F1D1D !important;
+  --accent-foreground: #FCA5A5 !important;
+  --border: #450A0A !important;
+  --input: #1C0606 !important;
+  --ring: #EF4444 !important;
+}
+
+/* Observatory reticle / coordinate grid subtle texture */
+.reticle-grid {
+  background-image: 
+    linear-gradient(rgba(194, 157, 56, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(194, 157, 56, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.night-vision .reticle-grid {
+  background-image: 
+    linear-gradient(rgba(220, 38, 38, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(220, 38, 38, 0.08) 1px, transparent 1px);
+}
+
+/* Custom technical scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: #3B4457;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C29D38;
+}
+.night-vision ::-webkit-scrollbar-thumb {
+  background: #7F1D1D;
+}
